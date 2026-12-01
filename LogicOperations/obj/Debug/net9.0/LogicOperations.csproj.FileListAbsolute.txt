@@ -1,0 +1,14 @@
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\bin\Debug\net9.0\LogicOperations.exe
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\bin\Debug\net9.0\LogicOperations.deps.json
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\bin\Debug\net9.0\LogicOperations.runtimeconfig.json
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\bin\Debug\net9.0\LogicOperations.dll
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\bin\Debug\net9.0\LogicOperations.pdb
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\LogicOperations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\LogicOperations.AssemblyInfoInputs.cache
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\LogicOperations.AssemblyInfo.cs
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\LogicOperations.csproj.CoreCompileInputs.cache
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\LogicOperations.dll
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\refint\LogicOperations.dll
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\LogicOperations.pdb
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\LogicOperations.genruntimeconfig.cache
+C:\Users\Sergey\C#_Обучение\LogicOperations\LogicOperations\obj\Debug\net9.0\ref\LogicOperations.dll
